@@ -1,0 +1,2 @@
+# No dependencies: this backend uses only the Python 3 standard library.
+# This file exists only because some panels expect a requirements.txt.
